@@ -78,8 +78,7 @@ end
 print("═══════════════════════════════════════════════════")
 print("  Enhanced DarkRP Rank System - Loaded Successfully!")
 print("  Version: 2.0.0 - Enhanced Remaster")
-print("  Author: Enhanced by AI")
-print("  Original: Giovanni DarkRP Rank System")
+print("  Author: Kvex422 and AI")
 print("═══════════════════════════════════════════════════")
 
 if SERVER then
